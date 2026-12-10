@@ -320,7 +320,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
   <div class="parthead"><div class="letter">1</div><h2>The Chute</h2><p>22 marks. Write it in Question1_yoursurname.py</p></div>
   <p class="lead">Orders slide down the chute to the elves at the bench. When a toy comes out wonky, it is thrown on the rework pile. The elf on rework always grabs the toy on top, so the pile is a stack, and sends that order back up the chute to be made again.</p>
   <svg class="flow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="IN puts an order into the chute. TAKE moves the order at the front to the bench. WONKY puts a wonky toy on top of the rework pile. REMAKE sends the order on top of the pile back up the chute to be made again."><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#FFF8EE"/></marker></defs><rect x="96" y="30" width="250" height="126" rx="14" fill="#FFF8EE"/><text x="221.0" y="70" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#0B2E22">Chute</text><text x="221.0" y="100" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="19" fill="#0B2E22">a queue of 8 orders</text><text x="221.0" y="130" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="17" fill="#0B2E22" opacity=".75">full: spills into Overflow.txt</text><rect x="430" y="30" width="196" height="126" rx="14" fill="#FFF8EE"/><text x="528.0" y="70" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#0B2E22">Bench</text><text x="528.0" y="100" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="19" fill="#0B2E22">an elf makes</text><text x="528.0" y="130" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="19" fill="#0B2E22" opacity="1">the toy</text><rect x="718" y="30" width="270" height="126" rx="14" fill="#FFF8EE"/><text x="853.0" y="70" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#0B2E22">Rework pile</text><text x="853.0" y="100" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="19" fill="#0B2E22">a stack of 5 orders</text><text x="853.0" y="130" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="17" fill="#0B2E22" opacity=".75">full: the toy is scrapped</text><line x1="12" y1="93" x2="92" y2="93" stroke="#FFF8EE" stroke-width="3.5" marker-end="url(#ah)"/><text x="50" y="78" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#E04A5C">IN</text><line x1="346" y1="93" x2="426" y2="93" stroke="#FFF8EE" stroke-width="3.5" marker-end="url(#ah)"/><text x="386" y="78" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#E04A5C">TAKE</text><line x1="626" y1="93" x2="714" y2="93" stroke="#FFF8EE" stroke-width="3.5" marker-end="url(#ah)"/><text x="672" y="78" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#E04A5C">WONKY</text><path d="M853 156 V226 Q853 244 835 244 H239 Q221 244 221 226 V162" fill="none" stroke="#FFF8EE" stroke-width="3.5" marker-end="url(#ah)"/><text x="537" y="234" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#E04A5C">REMAKE</text><text x="537" y="286" text-anchor="middle" font-family="Atkinson Hyperlegible, Segoe UI, sans-serif" font-size="19" fill="#FFF8EE">the order on top of the pile goes back up the chute to be made again</text></svg>
-  <p class="lead">In Question 2 the elves decide which toys come out wonky. Here, a log of the night tells you. Download it, then move it from Downloads into your folder:</p>
+  <p class="lead">In Question 2 the elves decide which toys come out wonky. Here, a log of the night tells you:</p>
   <div class="files"><button class="dl" data-file="Chute.txt"><img data-img="memo" alt="">Download Chute.txt</button></div>
 
   <article class="ticket" data-task="1a">
@@ -415,7 +415,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
         <h3>The chute log</h3>
         <p><span class="id">Chute.txt</span> is a log of the first part of the night. Each line is one command:</p>
         <div class="panel"><table><thead><tr><th>Line</th><th>What happened</th></tr></thead><tbody><tr><td><span class="id">IN,M107</span></td><td>order M107 drops into the back of the chute</td></tr><tr><td><span class="id">TAKE</span></td><td>an elf takes the order at the front of the chute to the bench</td></tr><tr><td><span class="id">WONKY,M107</span></td><td>the toy for order M107 came out wonky and is thrown on top of the rework pile</td></tr><tr><td><span class="id">REMAKE</span></td><td>the elf on rework takes the order on top of the pile and sends it back into the chute, to be made again</td></tr></tbody></table></div>
-        <p>Take the newline character off each line first. TAKE and REMAKE count only if the line is exactly that word. An IN or WONKY line must be the word, a comma, then an order ID (any text that is not empty), for example IN,M107. Every other line is skipped, and a blank line still counts as a line.</p>
+        <p>Ignore the newline at the end of each line. TAKE and REMAKE count only if the line is exactly that word. An IN or WONKY line must be the word, a comma, then an order ID (any text that is not empty), for example IN,M107. Every other line is skipped, and a blank line still counts as a line.</p>
         <p>The procedure <span class="id">ProcessLog()</span>:</p>
         <ul>
           <li>takes the name of a log file as its parameter</li>
@@ -464,9 +464,9 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
       <div id="liveBody">
         <img data-img="envin" alt="" style="width:120px">
         <h3 style="margin-top:8px">Run it</h3>
-        <p><span class="id">ChristmasEve_Live.txt</span> has downloaded: look at the top right of your browser. Move it from Downloads into your folder. If its name ends in (1), rename it to ChristmasEve_Live.txt.</p>
-        <p>In your Question 1 program, put # in front of <span class="id">ProcessLog("Chute.txt")</span> and add <span class="id">ProcessLog("ChristmasEve_Live.txt")</span> on the line below it. Run it without changing any other code.</p>
-        <p>Does your program get to the end of the file? How many orders are left in the chute? If it crashes or stops early, fix <span class="id">ProcessLog()</span> and run it again. Before you hand in, delete the live line, take the # off again and run Question 1 once more, so that Overflow.txt holds M111 and M101 again.</p>
+        <p><span class="id">ChristmasEve_Live.txt</span> has downloaded (top right of your browser). Move it into your folder, and rename it if its name ends in (1).</p>
+        <p>Change the main program of Question 1 to <span class="id">ProcessLog("ChristmasEve_Live.txt")</span> and run it, without changing anything else.</p>
+        <p>Does it reach the end of the file? How many orders are left in the chute? If it crashes or stops early, fix <span class="id">ProcessLog()</span> and run it again. Change the main program back to Chute.txt before you hand in.</p>
         <p><button class="mark" id="getAgain">Download the file again</button> <button class="mark" id="jinxBtn">See what Jinx did</button></p>
         <div id="jinxBody">
           <div class="elf" data-elf="jinx" style="width:120px;margin:74px auto 14px"></div>
@@ -489,7 +489,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
 <!-- ================= QUESTION 2 ================= -->
 <section class="part" id="partB">
   <div class="parthead"><div class="letter">2</div><h2>The Elves</h2><p>23 marks. Write it in Question2_yoursurname.py</p></div>
-  <p class="lead">Six elves work the night shift. Before you write any code, predict: which elf will make the most good toys? Download both files, then move them from Downloads into your folder:</p>
+  <p class="lead">Six elves work the night shift. Before you write any code, predict: which elf will make the most good toys?</p>
   <div class="files"><button class="dl" data-file="Elves.txt"><img data-img="memo" alt="">Download Elves.txt</button><button class="dl" data-file="Orders.txt"><img data-img="memo" alt="">Download Orders.txt</button></div>
 
   <article class="ticket wide" data-task="2">
@@ -515,7 +515,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
         <h3>Mistletoe, the steady elf</h3>
         <p>The class <span class="id">Elf</span> stores data about one elf. Mistletoe Malone is a plain <span class="id">Elf</span>.</p>
         <div class="panel"><table><thead><tr><th>Elf</th><th></th></tr></thead><tbody><tr><td><span class="id">Name : STRING</span></td><td>the elf's name</td></tr><tr><td><span class="id">GoodToys : INTEGER</span></td><td>how many good toys the elf has made tonight; starts at 0</td></tr><tr><td><span class="id">TicksUsed : INTEGER</span></td><td>how many ticks the elf has spent working tonight; starts at 0</td></tr><tr><td><span class="id">Constructor()</span></td><td>takes the name as its parameter and sets up the three attributes</td></tr><tr><td><span class="id">GetName()</span> <span class="id">GetGoodToys()</span> <span class="id">GetTicksUsed()</span></td><td>each returns its attribute</td></tr><tr><td><span class="id">GetKind()</span></td><td>returns "STEADY"</td></tr><tr><td><span class="id">TimeFor(Ticks)</span></td><td>returns how many ticks this elf needs for a toy that takes a steady elf <span class="id">Ticks</span> ticks. A steady elf returns <span class="id">Ticks</span></td></tr><tr><td><span class="id">IsWonky(Fragile)</span></td><td>returns TRUE if the toy comes out wonky. A steady elf returns <span class="id">Fragile</span></td></tr><tr><td><span class="id">CanFinish(Ticks)</span></td><td>returns TRUE if <span class="id">TicksUsed</span> plus <span class="id">TimeFor(Ticks)</span> is 24 or less</td></tr><tr><td><span class="id">MakeToy(Ticks, Glitter, Fragile)</span></td><td>adds <span class="id">TimeFor(Ticks)</span> to <span class="id">TicksUsed</span>. Then, if <span class="id">IsWonky(Fragile)</span> returns TRUE, returns FALSE. Otherwise adds 1 to <span class="id">GoodToys</span> and returns TRUE</td></tr></tbody></table></div>
-        <p>All the attributes are private. <span class="id">MakeToy()</span> must call <span class="id">TimeFor()</span> and <span class="id">IsWonky()</span>, so that <span class="id">SpeedyElf</span> and <span class="id">PerfectionistElf</span> only need to change those two methods. <span class="id">Elf</span> ignores <span class="id">Glitter</span>; <span class="id">GrumpElf</span> uses it in 2d.</p>
+        <p>All the attributes are private. <span class="id">MakeToy()</span> must call <span class="id">TimeFor()</span> and <span class="id">IsWonky()</span>, so <span class="id">SpeedyElf</span> and <span class="id">PerfectionistElf</span> only override those two. <span class="id">Elf</span> ignores <span class="id">Glitter</span>; <span class="id">GrumpElf</span> uses it in 2d.</p>
         <p>Write program code for the class <span class="id">Elf</span>, and for an exception class <span class="id">GlitterError</span> that Gristle will raise in 2d.</p>
         <button class="mark">Mark as done</button>
       </div>
@@ -532,7 +532,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
         <ul>
           <li>Its constructor calls the parent constructor and sets up a private attribute <span class="id">ToysTried</span>, which starts at 0.</li>
           <li><span class="id">GetKind()</span> returns "SPEEDY"</li>
-          <li><span class="id">TimeFor()</span> returns half of <span class="id">Ticks</span>, rounded up: 1 gives 1, 4 gives 2, 5 gives 3. (Python's round() would give 2 for 5 / 2, so don't use it.)</li>
+          <li><span class="id">TimeFor()</span> returns half of <span class="id">Ticks</span>, rounded up: 1 gives 1, 4 gives 2, 5 gives 3.</li>
           <li><span class="id">IsWonky()</span> adds 1 to <span class="id">ToysTried</span>. Then it returns TRUE if <span class="id">Fragile</span> is TRUE or <span class="id">ToysTried</span> is a multiple of 4, and FALSE otherwise.</li>
         </ul>
         <p>Write program code for the class <span class="id">SpeedyElf</span>.</p>
@@ -628,7 +628,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
 <!-- ================= QUESTION 3 ================= -->
 <section class="part" id="partC">
   <div class="parthead"><div class="letter">3</div><h2>The Helpline</h2><p>16 marks. Write it in Question3_yoursurname.py</p></div>
-  <p class="lead">After midnight, parents ring the Workshop helpline to ask whether a present is on the sleigh. The shelf file lists the 47 toys that made it, in the order they were finished. Download it, then move it from Downloads into your folder:</p>
+  <p class="lead">After midnight, parents ring the Workshop helpline to ask whether a present is on the sleigh. The shelf file lists the 47 toys that made it, in the order they were finished.</p>
   <div class="files"><button class="dl" data-file="Shelf.txt"><img data-img="memo" alt="">Download Shelf.txt</button></div>
 
   <article class="ticket" data-task="3a">
@@ -652,7 +652,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
     <div class="sheet">
       <div>
         <h3>Tidy the shelf</h3>
-        <p>The procedure <span class="id">SortShelf()</span> uses an insertion sort to put rows 0 to <span class="id">ShelfCount</span> - 1 of <span class="id">Shelf</span> into ascending order of order ID. Each row moves as a whole. Order IDs are compared as strings: "M009" &lt; "M010" is TRUE.</p>
+        <p>The procedure <span class="id">SortShelf()</span> uses an insertion sort to put rows 0 to <span class="id">ShelfCount</span> - 1 of <span class="id">Shelf</span> into ascending order of order ID. Each row moves as a whole. Compare order IDs as strings.</p>
         <p>Write program code for <span class="id">SortShelf()</span>.</p>
         <button class="mark">Mark as done</button>
       </div>
@@ -713,7 +713,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
     <div class="sheet">
       <div>
         <h3>Pudding and Cozonac</h3>
-        <p>Copy your Question 2 program to <span class="id">Question2_stretch_yoursurname.py</span> and work in the copy, so your marked answer still gives 47 of 59. Write two more subclasses of <span class="id">Elf</span> and add them to <span class="id">LoadElves()</span>.</p>
+        <p>Work in a copy of your Question 2 program, <span class="id">Question2_stretch_yoursurname.py</span>, so your marked answer stays as it is. Write two more subclasses of <span class="id">Elf</span> and add them to <span class="id">LoadElves()</span>.</p>
         <ul>
           <li>Pudding Sugarplum is a <span class="id">DreamerElf</span>, kind DREAMER. She daydreams: her <span class="id">CanFinish()</span> counts how many times it is called, returns FALSE on the 3rd, 6th, 9th... call, and otherwise returns what the parent's <span class="id">CanFinish()</span> returns.</li>
           <li>Cozonac Popescu is a <span class="id">BakerElf</span>, kind BAKER. Careful hands: nothing he makes is wonky. After every third toy he makes, he takes a one-tick cozonac break: his 3rd, 6th, 9th... toy takes one extra tick, and his <span class="id">CanFinish()</span> must include that tick. <span class="id">TicksUsed</span> is private to <span class="id">Elf</span>, so decide how the extra tick gets added.</li>
@@ -730,7 +730,7 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px 24px 70px;font-size:var(
     <div class="sheet">
       <div>
         <h3>Beat the foreman</h3>
-        <p><span class="id">RunShift()</span> always offers an order to <span class="id">Elves[0]</span> first. Copy your marked Question 2 program (not the S1 copy) to <span class="id">Question2_foreman_yoursurname.py</span>. In the copy, write <span class="id">MyShift(FileName)</span>, and change the main program to call <span class="id">LoadElves()</span> and then <span class="id">MyShift(&quot;Orders.txt&quot;)</span>.</p>
+        <p><span class="id">RunShift()</span> always offers an order to <span class="id">Elves[0]</span> first. Work in another copy of your marked Question 2 program (not the S1 copy), <span class="id">Question2_foreman_yoursurname.py</span>. Write <span class="id">MyShift(FileName)</span>, and change the main program to call <span class="id">LoadElves()</span> and then <span class="id">MyShift(&quot;Orders.txt&quot;)</span>.</p>
         <ul>
           <li>MyShift() reads the orders in file order, one at a time, and each order is either made by one elf or misses Christmas</li>
           <li>for each order, your foreman chooses which elves to offer it to and in what order, and it may decide not to offer an order at all</li>
